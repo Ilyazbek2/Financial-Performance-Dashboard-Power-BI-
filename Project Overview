@@ -1,19 +1,20 @@
-This project demonstrates the creation of a Financial Performance Dashboard using Power BI, focusing on transforming raw financial data into meaningful business insights through data modeling, DAX, and visualization best practices.
+📈 Dashboard Features
+1️⃣ KPI Cards
 
-The dashboard provides a clear overview of sales, profit, units sold, trends, and geographic performance.
+Total Sales
 
-🎯 Objectives
+Total Profit
 
-Clean and prepare data using Power Query
+Total Units Sold
 
-Create calculated columns and measures using DAX
+2️⃣ Visual Analysis
 
-Design an intuitive and visually appealing dashboard
+Units Sold by Segment (Bar Chart)
 
-Analyze financial performance by segment, product, time, and geography
+Profit by Product (Bar Chart)
 
-🛠 Tools & Technologies
+Units Sold by Year and Quarter (Table)
 
-Power BI Desktop
+Sales by Country (Map)
 
-DAX
+Gross Sales by Discount Band (Table)
