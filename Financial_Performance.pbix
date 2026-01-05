@@ -1,0 +1,20 @@
+🧮 DAX Examples
+Units Sold by Year
+UnitSold2014 =
+CALCULATE(
+    SUM(financials[Units Sold]),
+    financials[Year] = 2014
+)
+
+Discount Code Column
+Discount =
+LEFT(financials[Discount Band], 1)
+
+Discount_Code =
+SWITCH(
+    financials[Discount],
+    "N", 0,
+    "L", 1,
+    "M", 2,
+    "H", 3
+)
